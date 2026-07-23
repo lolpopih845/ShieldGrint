@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd72c8e7a2653c64abb1ba1e43200880, type: 3}
+  m_Name: TriangleStat
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyStatSO
+  Type: 0
+  base_stat:
+    _serializedList:
+    - Key: 0
+      Value: 3
+    - Key: 1
+      Value: 1
+    - Key: 2
+      Value: 0.5
+    - Key: 3
+      Value: 9
+    - Key: 4
+      Value: 3
+    - Key: 5
+      Value: 1
+    - Key: 6
+      Value: 1
+    - Key: 7
+      Value: 0
+    - Key: 8
+      Value: 1
+    - Key: 9
+      Value: 5
+    - Key: 10
+      Value: 0
+  upgrade_stat:
+    _serializedList:
+    - Key: 0
+      Value: 1
+    - Key: 1
+      Value: 0.1
+    - Key: 2
+      Value: 0.3
+    - Key: 3
+      Value: -0.09
+    - Key: 4
+      Value: 0.3
+    - Key: 5
+      Value: 1
+    - Key: 6
+      Value: 1
+    - Key: 7
+      Value: 3
+    - Key: 8
+      Value: 1.5
+    - Key: 9
+      Value: 3
+    - Key: 10
+      Value: 0.9
+  Sprite: {fileID: 21300000, guid: 2b70d8e58f0e65b4bae4aac47613b818, type: 3}
+  color: {r: 0.8867924, g: 0.35687056, b: 0.0292809, a: 1}
+  enemyShotPattern: {fileID: 11400000, guid: 4e3dc7b090523b840af8c253213248e2, type: 2}

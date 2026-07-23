@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f99ebf94b69113d44974d29dd7c69e6e, type: 3}
+  m_Name: BulletData
+  m_EditorClassIdentifier: Assembly-CSharp::BulletSO
+  Radius: 0
+  LifetimeMin: 7.5
+  LifetimeMax: 10
+  SpreadAngle: 7.5
+  LengthSpeedPerc: 10
+  Sprite: {fileID: 21300000, guid: a75bd430da7faa1439e6dcd88852e663, type: 3}
+  MaterialPlayer: {fileID: 2100000, guid: 1b79643fce79ed24e9ace470ad20eb61, type: 2}
+  MaterialPlayerCrit: {fileID: 2100000, guid: 9d7e6414522212c499d6007dc937cdf7, type: 2}
+  MaterialEnemy: {fileID: 2100000, guid: 60649f2baf797654ba682da29338191d, type: 2}
+  MaterialEnemyCrit: {fileID: 2100000, guid: ad4183a87ca885d4bb04336549e40cb7, type: 2}

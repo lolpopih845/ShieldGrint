@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd72c8e7a2653c64abb1ba1e43200880, type: 3}
+  m_Name: HexagonStat
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyStatSO
+  Type: 2
+  base_stat:
+    _serializedList:
+    - Key: 0
+      Value: 6
+    - Key: 1
+      Value: 0.9
+    - Key: 2
+      Value: 0.3
+    - Key: 3
+      Value: 36
+    - Key: 4
+      Value: 3
+    - Key: 5
+      Value: 6
+    - Key: 6
+      Value: 6
+    - Key: 7
+      Value: 0
+    - Key: 8
+      Value: 1
+    - Key: 9
+      Value: 3
+    - Key: 10
+      Value: 120
+  upgrade_stat:
+    _serializedList:
+    - Key: 0
+      Value: 3
+    - Key: 1
+      Value: 0.6
+    - Key: 2
+      Value: 0.3
+    - Key: 3
+      Value: -0.006
+    - Key: 4
+      Value: 0.36
+    - Key: 5
+      Value: 3
+    - Key: 6
+      Value: 3
+    - Key: 7
+      Value: 0.06
+    - Key: 8
+      Value: 0.6
+    - Key: 9
+      Value: 2
+    - Key: 10
+      Value: -6
+  Sprite: {fileID: -8265070675962163934, guid: 8c27c21f62e22324693b3866f3d2e0f0, type: 3}
+  color: {r: 0.4528302, g: 0, b: 0.06406748, a: 1}
+  enemyShotPattern: {fileID: 11400000, guid: 7887ad43c5f6b9347bb25a5576eae88e, type: 2}
